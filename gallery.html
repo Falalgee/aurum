@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — AURUM Hotel</title>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="bg-warm-ivory text-on-warm-ivory font-body antialiased overflow-x-hidden">
+  <header id="site-navbar" class="fixed top-0 inset-x-0 z-40 glass-panel transition-all duration-300">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col leading-none"><span class="font-headline text-title-lg tracking-[0.24em] text-on-near-black">AURUM</span></a>
+      <nav class="hidden lg:flex items-center gap-9">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Dining &amp; Bar</a>
+        <a href="gallery.html" aria-current="page" class="relative font-label text-label-lg uppercase text-on-near-black py-2">Gallery<span class="absolute bottom-0 left-0 right-0 h-[1.5px] bg-champagne-gold"></span></a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact-booking.html" class="hidden sm:inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover transition-all">Book Now</a>
+        <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 glass-button text-on-near-black"><span class="material-symbols-outlined text-xl">menu</span></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-near-black/95 px-6 py-4">
+      <nav class="flex flex-col">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-champagne-gold py-3">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="bg-near-black pt-32 pb-16 lg:pt-40 lg:pb-20 text-on-near-black">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin flex flex-col gap-4">
+        <span class="font-label text-label-sm uppercase text-champagne-gold tracking-[0.2em]">Spaces &amp; Atmosphere</span>
+        <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-near-black">The Gallery</h1>
+      </div>
+    </section>
+
+    <section class="py-section-sm lg:py-section-lg">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 gallery-item cursor-pointer overflow-hidden aspect-[16/10]" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCUdduoK5bGTX1fbKrWWJqQjcFXS5vA9WPS4VWYBW3EDiJ4PP9ExJQdB_-Vl6LqwiNXwAD3_jrTRGfRltDEToeO0O4dx8KeqaWD6RB_BwULx4VRVFu2DLcXR-oinXScMVh6ezxqPaKaht8S-qgse6KHJaQzH4gtkz98kh0w8D6_HcVlE2XotBTZQP0xWys1aJLH0q-i2605fK-ouC-ekTVYAl-DybH-oqmPKMoHcKHsJJb3ea4evA" data-caption="Rooftop Infinity Pool">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUdduoK5bGTX1fbKrWWJqQjcFXS5vA9WPS4VWYBW3EDiJ4PP9ExJQdB_-Vl6LqwiNXwAD3_jrTRGfRltDEToeO0O4dx8KeqaWD6RB_BwULx4VRVFu2DLcXR-oinXScMVh6ezxqPaKaht8S-qgse6KHJaQzH4gtkz98kh0w8D6_HcVlE2XotBTZQP0xWys1aJLH0q-i2605fK-ouC-ekTVYAl-DybH-oqmPKMoHcKHsJJb3ea4evA" class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-500">
+        </div>
+        <div class="md:col-span-1 gallery-item cursor-pointer overflow-hidden aspect-[3/4] md:aspect-auto" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBjqcF8nu8J-LXShzBNzVzI8KOgf56-qZN01DY7vm5dWEfipxFZktHyhIv4klLUKzN-ARZFmXI_LChIOY1Zo41JYL9XX4alFHBGlotrj2aBPCp77u3Y8sDVf-gi8ViCrt1NhWl6X_S3IF4JCESpeolptwwlqH55o_t20AIf_vmMZf4hcToBgaQq82kGokpKEOl-FslMx2sziu4yLe6WWyIBuACQeoiBK0SpAlimxyp_a-_J5ctSanbp" data-caption="Thermal Spa Sanctuary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjqcF8nu8J-LXShzBNzVzI8KOgf56-qZN01DY7vm5dWEfipxFZktHyhIv4klLUKzN-ARZFmXI_LChIOY1Zo41JYL9XX4alFHBGlotrj2aBPCp77u3Y8sDVf-gi8ViCrt1NhWl6X_S3IF4JCESpeolptwwlqH55o_t20AIf_vmMZf4hcToBgaQq82kGokpKEOl-FslMx2sziu4yLe6WWyIBuACQeoiBK0SpAlimxyp_a-_J5ctSanbp" class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-500">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="fixed inset-0 z-[100] bg-near-black/95 backdrop-blur-xl hidden flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+    <button id="lightbox-close" class="absolute top-6 right-6 w-12 h-12 flex items-center justify-center glass-button text-on-near-black z-[110]">
+      <span class="material-symbols-outlined text-2xl">close</span>
+    </button>
+    <div class="relative w-full max-w-[90vw] max-h-[85vh] flex flex-col items-center justify-center px-4">
+      <img id="lightbox-img" src="" alt="Gallery Image" class="max-w-full max-h-[75vh] object-contain shadow-2xl">
+      <p id="lightbox-caption" class="mt-6 font-headline text-title-lg text-on-near-black text-center"></p>
+    </div>
+  </div>
+
+  <footer class="bg-near-black text-on-near-black pb-12 pt-16">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin border-t border-stone-grey/20 pt-10 text-center">
+       <p class="text-body-sm text-stone-grey">&copy; 2026 AURUM Hotel &amp; Suites.</p>
+    </div>
+  </footer>
+</body>
+</html>

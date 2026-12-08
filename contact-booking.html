@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Booking — AURUM Hotel</title>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="bg-warm-ivory text-on-warm-ivory font-body antialiased overflow-x-hidden">
+  <header id="site-navbar" class="fixed top-0 inset-x-0 z-40 glass-panel transition-all duration-300">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col leading-none"><span class="font-headline text-title-lg tracking-[0.24em] text-on-near-black">AURUM</span></a>
+      <nav class="hidden lg:flex items-center gap-9">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">About</a>
+        <a href="contact-booking.html" aria-current="page" class="relative font-label text-label-lg uppercase text-on-near-black py-2">Contact<span class="absolute bottom-0 left-0 right-0 h-[1.5px] bg-champagne-gold"></span></a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact-booking.html" class="hidden sm:inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover transition-all">Book Now</a>
+        <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 glass-button text-on-near-black"><span class="material-symbols-outlined text-xl">menu</span></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-near-black/95 px-6 py-4">
+      <nav class="flex flex-col">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-champagne-gold py-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="bg-near-black text-on-near-black pt-32 pb-16 lg:pt-40 lg:pb-20">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin">
+        <span class="font-label text-label-sm uppercase text-champagne-gold tracking-[0.2em]">Reservations</span>
+        <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-near-black mt-4">Plan your stay.</h1>
+      </div>
+    </section>
+
+    <section class="py-section-sm lg:py-section-lg">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-4 flex flex-col gap-10">
+          <div class="flex flex-col gap-4">
+            <span class="font-label text-label-sm uppercase text-stone-grey tracking-[0.2em]">Direct Contact</span>
+            <div class="flex flex-col gap-3 font-body text-body-md text-on-warm-ivory/80">
+              <a href="tel:+23412718840" class="hover:text-champagne-gold">+234 1 271 8840</a>
+              <a href="mailto:concierge@aurumlagos.com" class="hover:text-champagne-gold">concierge@aurumlagos.com</a>
+            </div>
+          </div>
+          <div class="flex flex-col gap-4">
+            <span class="font-label text-label-sm uppercase text-stone-grey tracking-[0.2em]">Location</span>
+            <p class="font-body text-body-md text-on-warm-ivory/80">14 Adeola Odeku Street<br>Victoria Island<br>Lagos, Nigeria</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div class="bg-near-black/5 p-8 md:p-12 border border-stone-grey/20">
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10" data-success-msg="booking-success">
+              <label class="flex flex-col gap-2 md:col-span-2"><span class="text-[10px] uppercase text-stone-grey">Full Name</span><input type="text" required class="bg-transparent border-b border-stone-grey/40 py-2 focus:border-champagne-gold outline-none"></label>
+              <label class="flex flex-col gap-2"><span class="text-[10px] uppercase text-stone-grey">Email</span><input type="email" required class="bg-transparent border-b border-stone-grey/40 py-2 focus:border-champagne-gold outline-none"></label>
+              <label class="flex flex-col gap-2"><span class="text-[10px] uppercase text-stone-grey">Phone</span><input type="tel" required class="bg-transparent border-b border-stone-grey/40 py-2 focus:border-champagne-gold outline-none"></label>
+              <label class="flex flex-col gap-2"><span class="text-[10px] uppercase text-stone-grey">Check-in</span><input type="date" required class="bg-transparent border-b border-stone-grey/40 py-2 focus:border-champagne-gold outline-none"></label>
+              <label class="flex flex-col gap-2"><span class="text-[10px] uppercase text-stone-grey">Check-out</span><input type="date" required class="bg-transparent border-b border-stone-grey/40 py-2 focus:border-champagne-gold outline-none"></label>
+              <div class="md:col-span-2 pt-6 flex flex-col items-start gap-4">
+                <button type="submit" class="h-12 px-8 bg-near-black text-on-near-black font-label text-label-lg uppercase hover:bg-champagne-gold hover:text-on-champagne-gold transition-all">Request Reservation</button>
+                <span id="booking-success" class="hidden text-forest-green font-medium">Request received. Our team will be in touch shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-near-black text-on-near-black pb-12 pt-16">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin border-t border-stone-grey/20 pt-10 text-center">
+       <p class="text-body-sm text-stone-grey">&copy; 2026 AURUM Hotel &amp; Suites.</p>
+    </div>
+  </footer>
+</body>
+</html>

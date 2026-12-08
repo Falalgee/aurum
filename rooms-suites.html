@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms &amp; Suites — AURUM Hotel</title>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="bg-warm-ivory text-on-warm-ivory font-body antialiased overflow-x-hidden">
+  <header id="site-navbar" class="fixed top-0 inset-x-0 z-40 glass-panel transition-all duration-300">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col leading-none"><span class="font-headline text-title-lg tracking-[0.24em] text-on-near-black">AURUM</span></a>
+      <nav class="hidden lg:flex items-center gap-9">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Home</a>
+        <a href="rooms-suites.html" aria-current="page" class="relative font-label text-label-lg uppercase text-on-near-black py-2">Rooms &amp; Suites<span class="absolute bottom-0 left-0 right-0 h-[1.5px] bg-champagne-gold"></span></a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact-booking.html" class="hidden sm:inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover transition-all">Book Now</a>
+        <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 glass-button text-on-near-black"><span class="material-symbols-outlined text-xl">menu</span></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-near-black/95 px-6 py-4">
+      <nav class="flex flex-col">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-champagne-gold py-3">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="relative w-full h-[60vh] min-h-[450px] flex flex-col justify-end bg-near-black pb-16 lg:pb-20 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnaZrh1vi8TIwMZXhb2TO2Dlq4BCHmDd_k6tuk-hg4t0LAeKq48qeUVZnz8uNMdZ8T9mM7E8VWje8vZZ617LIYH895849LihJ4nAhuX0yIgkJ6ujiogu_uUBF-14-v78u9u7ceFPGsE7YfJYj9FvyHmIojWiV1Uw5ZCaOwhz8YGFmrnnsatWsZSVNp5ZMDKfrjQF8-kOnJulA69UfvhD4OeVzuOBiVUNPhrO_0I8bgCW8Iv2ZQ4a6S" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#11100E] via-[#11100E]/50 to-transparent"></div>
+      <div class="relative z-10 max-w-[1360px] mx-auto px-6 lg:px-page-margin flex flex-col gap-4">
+        <span class="font-label text-label-sm uppercase text-champagne-gold tracking-[0.2em]">Accommodations</span>
+        <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-near-black">Rooms &amp; Suites</h1>
+      </div>
+    </section>
+
+    <section class="py-section-sm lg:py-section-lg">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin flex flex-col gap-16">
+        <div class="flex flex-wrap items-center gap-8 border-b border-stone-grey/20 pb-4">
+          <button data-filter="all" class="room-tab pb-2 border-b-2 border-champagne-gold text-on-warm-ivory font-label text-label-lg uppercase">All Suites</button>
+          <button data-filter="deluxe" class="room-tab pb-2 border-b-2 border-transparent text-on-warm-ivory/50 hover:text-on-warm-ivory font-label text-label-lg uppercase">Deluxe</button>
+          <button data-filter="executive" class="room-tab pb-2 border-b-2 border-transparent text-on-warm-ivory/50 hover:text-on-warm-ivory font-label text-label-lg uppercase">Executive</button>
+        </div>
+
+        <div id="rooms-list" class="flex flex-col gap-24">
+          <article data-category="deluxe" class="room-row group grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDNfXncEa224bBxABgeLlKdeIZQSaU_znjg3r3Coyo6oopM4HwpHn5vdyBeNW7F3BVCiQiwehOPxDd9I-q40IkFZ1nMDvb5KEiMJBs9u184g7qSpVd-e9bTLOiBom7y72XfnbDAnmd1hQlABI449XrRMRYevaADUzN5X797U98We_j6KutTw3gPvetrbyY-Bio9jZ-rAysEZEAy4nl0dMi6v3Xnu8ESbvyERyHPInZ7dUV90-7m" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"></div>
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <span class="font-label text-label-sm uppercase text-stone-grey">Deluxe Collection</span>
+              <h2 class="font-headline text-headline-lg text-on-warm-ivory">Victoria Deluxe</h2>
+              <p class="font-body text-body-md text-on-warm-ivory/70">A serene sanctuary overlooking the palm courtyard. It features dark walnut paneling and a limestone soaking tub.</p>
+              <div class="grid grid-cols-3 gap-4 py-5 border-y border-stone-grey/20">
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Size</span><span class="text-body-sm">48 sqm</span></div>
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Bed</span><span class="text-body-sm">King</span></div>
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Occupancy</span><span class="text-body-sm">2 Guests</span></div>
+              </div>
+              <div class="flex items-center justify-between pt-2">
+                <span class="font-headline text-title-lg">From $420</span>
+                <a href="contact-booking.html" class="inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover">Book Suite</a>
+              </div>
+            </div>
+          </article>
+          
+          <article data-category="executive" class="room-row group grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 lg:order-2 overflow-hidden aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDnaZrh1vi8TIwMZXhb2TO2Dlq4BCHmDd_k6tuk-hg4t0LAeKq48qeUVZnz8uNMdZ8T9mM7E8VWje8vZZ617LIYH895849LihJ4nAhuX0yIgkJ6ujiogu_uUBF-14-v78u9u7ceFPGsE7YfJYj9FvyHmIojWiV1Uw5ZCaOwhz8YGFmrnnsatWsZSVNp5ZMDKfrjQF8-kOnJulA69UfvhD4OeVzuOBiVUNPhrO_0I8bgCW8Iv2ZQ4a6S" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"></div>
+            <div class="lg:col-span-5 lg:order-1 flex flex-col gap-6">
+              <span class="font-label text-label-sm uppercase text-stone-grey">Executive Collection</span>
+              <h2 class="font-headline text-headline-lg text-on-warm-ivory">Atlantic Executive</h2>
+              <p class="font-body text-body-md text-on-warm-ivory/70">Elevated with sweeping coastal views. It includes a dedicated study desk and a separate lounge.</p>
+              <div class="grid grid-cols-3 gap-4 py-5 border-y border-stone-grey/20">
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Size</span><span class="text-body-sm">72 sqm</span></div>
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Bed</span><span class="text-body-sm">Super King</span></div>
+                <div><span class="block text-[10px] uppercase text-stone-grey mb-1">Occupancy</span><span class="text-body-sm">3 Guests</span></div>
+              </div>
+              <div class="flex items-center justify-between pt-2">
+                <span class="font-headline text-title-lg">From $640</span>
+                <a href="contact-booking.html" class="inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover">Book Suite</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-near-black text-on-near-black pb-12 pt-16">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin border-t border-stone-grey/20 pt-10 text-center">
+       <p class="text-body-sm text-stone-grey">&copy; 2026 AURUM Hotel &amp; Suites.</p>
+    </div>
+  </footer>
+</body>
+</html>

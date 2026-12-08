@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — AURUM Hotel</title>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="bg-warm-ivory text-on-warm-ivory font-body antialiased overflow-x-hidden">
+  <header id="site-navbar" class="fixed top-0 inset-x-0 z-40 glass-panel transition-all duration-300">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col leading-none"><span class="font-headline text-title-lg tracking-[0.24em] text-on-near-black">AURUM</span></a>
+      <nav class="hidden lg:flex items-center gap-9">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Gallery</a>
+        <a href="about.html" aria-current="page" class="relative font-label text-label-lg uppercase text-on-near-black py-2">About<span class="absolute bottom-0 left-0 right-0 h-[1.5px] bg-champagne-gold"></span></a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 hover:text-on-near-black py-2">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact-booking.html" class="hidden sm:inline-flex items-center justify-center h-11 px-6 bg-champagne-gold text-on-champagne-gold font-label text-label-lg uppercase hover:bg-gold-hover transition-all">Book Now</a>
+        <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 glass-button text-on-near-black"><span class="material-symbols-outlined text-xl">menu</span></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-near-black/95 px-6 py-4">
+      <nav class="flex flex-col">
+        <a href="index.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Home</a>
+        <a href="rooms-suites.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Rooms &amp; Suites</a>
+        <a href="dining-bar.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Dining &amp; Bar</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Gallery</a>
+        <a href="about.html" class="font-label text-label-lg uppercase text-champagne-gold py-3">About</a>
+        <a href="contact-booking.html" class="font-label text-label-lg uppercase text-on-near-black/60 py-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="py-section-sm lg:py-section-lg">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-7 flex flex-col gap-6 pb-8">
+          <span class="font-label text-label-sm uppercase text-stone-grey tracking-[0.2em]">Our Story</span>
+          <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-warm-ivory">A quiet legacy on the Lagos coastline.</h1>
+          <p class="font-body text-body-lg text-on-warm-ivory/70 max-w-xl">AURUM began with a simple question: How do you create a sanctuary in the middle of a bustling city? The answer was to build upwards, looking out toward the Atlantic.</p>
+        </div>
+        <div class="lg:col-span-5"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCUwnd2oyspiEW41OkjCs0-JCl-TVHZIUmfJ8sdsfg0pu8BHcVQecWnLPGXJ7FLBFJiixksUU5hkOeMDCH1n9DDtK0I5tSWBnur7ZjPlItd4qwaCsPx1MmD2xsvP_1tDs0cTwBpYdm1YIe8-YWljRHblhyK4_Df1YNb9a56Xcjf8lcSozN738X9JtpSPK-mav6amYG7zQ3v3xx-SAVmFj32UIKns6oI_bSDvs3f8XfJf8lsDQSBOEoao14" class="w-full aspect-[3/4] object-cover"></div>
+      </div>
+    </section>
+
+    <section class="bg-near-black py-section-sm lg:py-section-lg text-on-near-black">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5"><span class="font-label text-label-sm uppercase text-champagne-gold tracking-[0.2em]">The Philosophy</span></div>
+        <div class="lg:col-span-7">
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-near-black leading-tight">"Luxury is not about excess. It is about removing the friction between you and a moment of peace."</h2>
+          <p class="font-body text-body-md text-stone-grey mt-6">We designed AURUM for the modern traveler who values discretion over spectacle. From the acoustic engineering in our walls to the specific thread count of our linen, we focus on the details you feel rather than see.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-near-black text-on-near-black pb-12 pt-16">
+    <div class="max-w-[1360px] mx-auto px-6 lg:px-page-margin border-t border-stone-grey/20 pt-10 text-center">
+       <p class="text-body-sm text-stone-grey">&copy; 2026 AURUM Hotel &amp; Suites.</p>
+    </div>
+  </footer>
+</body>
+</html>
